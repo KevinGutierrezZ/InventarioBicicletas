@@ -28,7 +28,7 @@ public class Convencional extends Bicicleta {
 
     @Override
     public String getTipo() {
-        return "Convencional";
+        return "CONVENCIONAL";
     }
 
     @Override

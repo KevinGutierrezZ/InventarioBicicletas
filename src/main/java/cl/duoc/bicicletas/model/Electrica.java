@@ -27,7 +27,7 @@ public class Electrica extends Bicicleta {
 
     @Override
     public String getTipo() {
-        return "Electrica";
+        return "ELECTRICA";
     }
 
     @Override
