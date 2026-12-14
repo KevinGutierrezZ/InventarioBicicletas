@@ -7,10 +7,18 @@ import java.sql.SQLException;
 public class Conexion {
 
     private static final String URL = "jdbc:oracle:thin:@localhost:1521:xe";
-    private static final String USUARIO = "SYSTEM";
-    private static final String PASSWORD = "INGRESAR CONTRASEÑA PROPIA";
 
     public static Connection obtenerConexion() throws SQLException {
-        return DriverManager.getConnection(URL, USUARIO, PASSWORD);
+
+        String usuario = System.getenv("ORACLE_USER");
+        String password = System.getenv("ORACLE_PASSWORD");
+
+        if (usuario == null || password == null) {
+            throw new SQLException(
+                    "Faltan las variables de entorno ORACLE_USER y ORACLE_PASSWORD."
+            );
+        }
+
+        return DriverManager.getConnection(URL, usuario, password);
     }
 }
