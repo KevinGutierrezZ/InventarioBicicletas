@@ -12,70 +12,135 @@
 <?import javafx.scene.layout.Region?>
 <?import javafx.scene.layout.VBox?>
 
+<BorderPane maxHeight="-Infinity"
+            maxWidth="-Infinity"
+            minHeight="-Infinity"
+            minWidth="-Infinity"
+            prefHeight="540.0"
+            prefWidth="960.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.bicicletas.controller.BicicletasController">
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="540.0" prefWidth="960.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
-   <top>
-      <HBox fillHeight="false" prefHeight="39.0" prefWidth="960.0" BorderPane.alignment="CENTER">
-         <children>
-            <Label text="Inventario de bicicletas" />
-            <Region prefHeight="200.0" prefWidth="200.0" HBox.hgrow="ALWAYS" />
-            <TextField prefWidth="260.0" text="Buscar por código o modelo" />
-         </children>
-      </HBox>
-   </top>
-   <left>
-      <TableView prefHeight="440.0" prefWidth="299.0" BorderPane.alignment="CENTER">
-        <columns>
-          <TableColumn prefWidth="75.0" text="Código" />
-          <TableColumn prefWidth="75.0" text="Modelo" />
-            <TableColumn prefWidth="75.0" text="Tipo" />
-            <TableColumn prefWidth="75.0" text="Resultado" />
-        </columns>
-         <BorderPane.margin>
-            <Insets top="6.0" />
-         </BorderPane.margin>
-      </TableView>
-   </left>
-   <center>
-      <VBox prefHeight="274.0" prefWidth="661.0" spacing="10.0" BorderPane.alignment="CENTER">
-         <children>
-            <Label prefHeight="21.0" prefWidth="94.0" text="Código" />
-            <TextField />
-            <Label text="Modelo" />
-            <TextField />
-            <Label text="Tipo" />
-            <ComboBox maxWidth="1.7976931348623157E308" prefWidth="150.0" />
-            <VBox prefHeight="55.0" spacing="4.0">
-               <children>
-                  <Label text="Marchas" />
-                  <TextField />
-               </children>
-            </VBox>
-            <VBox prefHeight="57.0" spacing="4.0">
-               <children>
-                  <Label text="Autonomía (km)" />
-                  <TextField prefHeight="25.0" prefWidth="608.0" />
-               </children>
-               <padding>
-                  <Insets top="12.0" />
-               </padding>
-            </VBox>
-            <HBox>
-               <children>
-                  <Button mnemonicParsing="false" text="Nuevo" />
-                  <Button mnemonicParsing="false" text="Guardar" />
-                  <Button mnemonicParsing="false" text="Cancelar" />
-                  <Button mnemonicParsing="false" text="Eliminar" />
-               </children>
-               <padding>
-                  <Insets top="12.0" />
-               </padding>
-            </HBox>
-            <Label VBox.vgrow="NEVER" />
-         </children>
-         <padding>
-            <Insets top="12.0" />
-         </padding>
-      </VBox>
-   </center>
+    <top>
+        <HBox fillHeight="false"
+              prefHeight="39.0"
+              prefWidth="960.0"
+              BorderPane.alignment="CENTER">
+            <children>
+                <Label text="Inventario de bicicletas"/>
+
+                <Region prefHeight="200.0"
+                        prefWidth="200.0"
+                        HBox.hgrow="ALWAYS"/>
+
+                <TextField fx:id="txtBuscar"
+                           prefWidth="260.0"
+                           promptText="Buscar por código o modelo"/>
+            </children>
+        </HBox>
+    </top>
+
+    <left>
+        <TableView fx:id="tablaBicicletas"
+                   prefHeight="440.0"
+                   prefWidth="299.0"
+                   BorderPane.alignment="CENTER">
+            <columns>
+                <TableColumn fx:id="colCodigo"
+                             prefWidth="75.0"
+                             text="Código"/>
+
+                <TableColumn fx:id="colModelo"
+                             prefWidth="75.0"
+                             text="Modelo"/>
+
+                <TableColumn fx:id="colTipo"
+                             prefWidth="75.0"
+                             text="Tipo"/>
+
+                <TableColumn fx:id="colResultado"
+                             prefWidth="75.0"
+                             text="Resultado"/>
+            </columns>
+
+            <BorderPane.margin>
+                <Insets top="6.0"/>
+            </BorderPane.margin>
+        </TableView>
+    </left>
+
+    <center>
+        <VBox prefHeight="274.0"
+              prefWidth="661.0"
+              spacing="10.0"
+              BorderPane.alignment="CENTER">
+
+            <children>
+                <Label text="Código"/>
+                <TextField fx:id="txtCodigo"/>
+
+                <Label text="Modelo"/>
+                <TextField fx:id="txtModelo"/>
+
+                <Label text="Tipo"/>
+                <ComboBox fx:id="cmbTipo"
+                          maxWidth="1.7976931348623157E308"
+                          prefWidth="150.0"/>
+
+                <VBox fx:id="boxConvencional"
+                      prefHeight="55.0"
+                      spacing="4.0">
+                    <children>
+                        <Label text="Marchas"/>
+                        <TextField fx:id="txtMarchas"/>
+                    </children>
+                </VBox>
+
+                <VBox fx:id="boxElectrica"
+                      prefHeight="57.0"
+                      spacing="4.0">
+                    <children>
+                        <Label text="Autonomía (km)"/>
+                        <TextField fx:id="txtAutonomia"/>
+                    </children>
+                    <padding>
+                        <Insets top="12.0"/>
+                    </padding>
+                </VBox>
+
+                <HBox>
+                    <children>
+                        <Button mnemonicParsing="false"
+                                text="Nuevo"
+                                onAction="#onNuevo"/>
+
+                        <Button mnemonicParsing="false"
+                                text="Guardar"
+                                onAction="#onGuardar"/>
+
+                        <Button mnemonicParsing="false"
+                                text="Cancelar"
+                                onAction="#onCancelar"/>
+
+                        <Button mnemonicParsing="false"
+                                text="Eliminar"
+                                onAction="#onEliminar"/>
+                    </children>
+
+                    <padding>
+                        <Insets top="12.0"/>
+                    </padding>
+                </HBox>
+
+                <Label fx:id="lblMensaje"
+                       VBox.vgrow="NEVER"/>
+            </children>
+
+            <padding>
+                <Insets top="12.0"/>
+            </padding>
+        </VBox>
+    </center>
+
 </BorderPane>
