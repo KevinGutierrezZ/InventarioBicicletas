@@ -20,7 +20,7 @@
             prefWidth="960.0"
             xmlns="http://javafx.com/javafx/21"
             xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="cl.duoc.bicicletas.controller.BicicletasController">
+            fx:controller="cl.duoc.bicicletas.controller.PrincipalController">
 
     <top>
         <HBox fillHeight="false"
