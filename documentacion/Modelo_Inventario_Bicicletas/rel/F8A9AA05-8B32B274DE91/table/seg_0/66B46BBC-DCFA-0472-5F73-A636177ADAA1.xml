@@ -1,0 +1,156 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="66B46BBC-DCFA-0472-5F73-A636177ADAA1" schemaObject="A6FD5962-56F3-07AF-D37D-C042C4B15AAD" name="BICICLETAS">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>BICICLETAS</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:47 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID" id="49F1FDBC-2570-396C-1575-FCB9DD82B8B1">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>BICICLETAS</sourceObjSchema>
+<sourceObjName>ID</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO" id="39A1B684-5B60-A5B9-BBF6-D9C5E0759299">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>BICICLETAS</sourceObjSchema>
+<sourceObjName>CODIGO</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MODELO" id="19434174-8F63-5DD3-C407-B601F7B2B965">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>BICICLETAS</sourceObjSchema>
+<sourceObjName>MODELO</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO" id="6E0153D7-7D48-F85B-E59A-6EF32CFA5E81">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>BICICLETAS</sourceObjSchema>
+<sourceObjName>TIPO</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<constraintName>CK_TIPO_BICICLETA</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;CONVENCIONAL&apos;" description=""/>
+<valueDef value="&apos;ELECTRICA&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MARCHAS" id="F6F662A6-58FD-9D89-7111-99DAD91B919A">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>BICICLETAS</sourceObjSchema>
+<sourceObjName>MARCHAS</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AUTONOMIA_KM" id="80789220-CD5B-250D-BDE2-7FBB18E7293A">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>BICICLETAS</sourceObjSchema>
+<sourceObjName>AUTONOMIA_KM</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="84297ED1-67D1-837E-B3AB-5AE38F36DC34" schemaObject="A6FD5962-56F3-07AF-D37D-C042C4B15AAD" name="BICICLETAS_PK">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008510</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="49F1FDBC-2570-396C-1575-FCB9DD82B8B1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8939ECA7-00F5-EAAC-2F24-D8626F55C1A4" schemaObject="A6FD5962-56F3-07AF-D37D-C042C4B15AAD" name="BICICLETAS_CODIGO_UN">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008511</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="39A1B684-5B60-A5B9-BBF6-D9C5E0759299"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_DATOS_BICICLETA" directorySegmentName="seg_0" id="5EA4F394-2C14-36A8-1362-E182AB7CF8FC">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>CK_DATOS_BICICLETA</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:49 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<rule><![CDATA[
+            (TIPO = 'CONVENCIONAL'
+             AND MARCHAS > 0
+             AND AUTONOMIA_KM IS NULL)
+            OR
+            (TIPO = 'ELECTRICA'
+             AND AUTONOMIA_KM > 0
+             AND MARCHAS IS NULL)
+        ]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

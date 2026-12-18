@@ -1,0 +1,141 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EB967D5B-9B8B-0936-04C8-B61F8EA394D6" name="BICICLETAS">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:08:01 UTC</createdTime>
+<generatorID>66B46BBC-DCFA-0472-5F73-A636177ADAA1</generatorID>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<engineerTo>
+<item key="F8A9AA05-B5B1-4669-A344-8B32B274DE91" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID" id="08991DD5-E56F-2128-CB12-42D7DDF1CF23">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:08:01 UTC</createdTime>
+<generatorID>49F1FDBC-2570-396C-1575-FCB9DD82B8B1</generatorID>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<engineerTo>
+<item key="F8A9AA05-B5B1-4669-A344-8B32B274DE91" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CODIGO" id="8D3D5A46-250B-8FF8-8E09-E624DAC7079B">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:08:01 UTC</createdTime>
+<generatorID>39A1B684-5B60-A5B9-BBF6-D9C5E0759299</generatorID>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<engineerTo>
+<item key="F8A9AA05-B5B1-4669-A344-8B32B274DE91" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="MODELO" id="CCD233CB-EC67-7A69-D9C0-84BB9622898C">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:08:01 UTC</createdTime>
+<generatorID>19434174-8F63-5DD3-C407-B601F7B2B965</generatorID>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<engineerTo>
+<item key="F8A9AA05-B5B1-4669-A344-8B32B274DE91" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TIPO" id="391E5528-E72D-1FAA-4FBE-4CB9F4C5BA8F">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:08:01 UTC</createdTime>
+<generatorID>6E0153D7-7D48-F85B-E59A-6EF32CFA5E81</generatorID>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<engineerTo>
+<item key="F8A9AA05-B5B1-4669-A344-8B32B274DE91" value="true"/>
+</engineerTo>
+<constraintName>CK_TIPO_BICICLETA</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;CONVENCIONAL&apos;" description=""/>
+<valueDef value="&apos;ELECTRICA&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="MARCHAS" id="117E781E-A588-E65C-23A1-7DC2F030E185">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:08:01 UTC</createdTime>
+<generatorID>F6F662A6-58FD-9D89-7111-99DAD91B919A</generatorID>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<engineerTo>
+<item key="F8A9AA05-B5B1-4669-A344-8B32B274DE91" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+</Attribute>
+<Attribute name="AUTONOMIA KM" id="9F7821BD-BA47-0358-FDC7-94E54F9784B4">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:08:01 UTC</createdTime>
+<generatorID>80789220-CD5B-250D-BDE2-7FBB18E7293A</generatorID>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<engineerTo>
+<item key="F8A9AA05-B5B1-4669-A344-8B32B274DE91" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="83F4B385-FCB1-556A-E7B5-E833486FA4B3" name="BICICLETAS PK">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:08:01 UTC</createdTime>
+<generatorID>84297ED1-67D1-837E-B3AB-5AE38F36DC34</generatorID>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<engineerTo>
+<item key="F8A9AA05-B5B1-4669-A344-8B32B274DE91" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>08991DD5-E56F-2128-CB12-42D7DDF1CF23</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="409007AF-48A1-87A7-8A0E-1FB6395816EF" name="BICICLETAS CODIGO UN">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:08:01 UTC</createdTime>
+<generatorID>8939ECA7-00F5-EAAC-2F24-D8626F55C1A4</generatorID>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<engineerTo>
+<item key="F8A9AA05-B5B1-4669-A344-8B32B274DE91" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>8D3D5A46-250B-8FF8-8E09-E624DAC7079B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

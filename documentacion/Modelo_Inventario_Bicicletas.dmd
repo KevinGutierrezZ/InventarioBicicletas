@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Modelo_Inventario_Bicicletas" id="F4D0BD36-1881-618B-217B-FF4008A5703C" version="3.5">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 21:37:33 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>F4D0BD36-1881-618B-217B-FF4008A5703C</designId>
+</OSDM_Design>

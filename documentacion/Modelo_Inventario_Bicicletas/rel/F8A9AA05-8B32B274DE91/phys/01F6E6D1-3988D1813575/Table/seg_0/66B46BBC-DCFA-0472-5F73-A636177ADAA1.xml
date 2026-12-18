@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="BICICLETAS" directorySegmentName="seg_0" id="66B46BBC-DCFA-0472-5F73-A636177ADAA1">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:47 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<schemaObject>A6FD5962-56F3-07AF-D37D-C042C4B15AAD</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>21DAB4C9-BD76-4864-9A9D-58E2769A3435</segment>
+<tableSpace>EF5D672F-5AA8-23F1-F9D0-834C964EAAE7</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="MODELO" id="19434174-8F63-5DD3-C407-B601F7B2B965">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CODIGO" id="39A1B684-5B60-A5B9-BBF6-D9C5E0759299">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID" id="49F1FDBC-2570-396C-1575-FCB9DD82B8B1">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TIPO" id="6E0153D7-7D48-F85B-E59A-6EF32CFA5E81">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AUTONOMIA_KM" id="80789220-CD5B-250D-BDE2-7FBB18E7293A">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MARCHAS" id="F6F662A6-58FD-9D89-7111-99DAD91B919A">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="BICICLETAS_PK" id="84297ED1-67D1-837E-B3AB-5AE38F36DC34">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<schemaObject>A6FD5962-56F3-07AF-D37D-C042C4B15AAD</schemaObject>
+<segment>47D95DB2-D005-EE46-0766-8FDC1AAF8554</segment>
+<tableSpace>EF5D672F-5AA8-23F1-F9D0-834C964EAAE7</tableSpace>
+<indexSegment>47D95DB2-D005-EE46-0766-8FDC1AAF8554</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="CK_DATOS_BICICLETA" id="5EA4F394-2C14-36A8-1362-E182AB7CF8FC">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:49 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="BICICLETAS_CODIGO_UN" id="8939ECA7-00F5-EAAC-2F24-D8626F55C1A4">
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:48 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<schemaObject>A6FD5962-56F3-07AF-D37D-C042C4B15AAD</schemaObject>
+<segment>47D95DB2-D005-EE46-0766-8FDC1AAF8554</segment>
+<tableSpace>EF5D672F-5AA8-23F1-F9D0-834C964EAAE7</tableSpace>
+<indexSegment>47D95DB2-D005-EE46-0766-8FDC1AAF8554</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

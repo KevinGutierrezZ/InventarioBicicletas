@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="SYSTEM" directorySegmentName="seg_0" id="D1685C25-67E5-9330-1DFC-AA47845FB255">
+<sourceConnName>Base Datos</sourceConnName>
+<sourceObjName>SYSTEM</sourceObjName>
+<createdBy>Kevin</createdBy>
+<createdTime>2026-12-18 22:07:47 UTC</createdTime>
+<ownerDesignName>Modelo_Inventario_Bicicletas</ownerDesignName>
+<schemaObject>A6FD5962-56F3-07AF-D37D-C042C4B15AAD</schemaObject>
+</UserOraclev10g>

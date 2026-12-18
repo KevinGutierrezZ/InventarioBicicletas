@@ -45,7 +45,13 @@ public class BicicletaDAOImpl implements BicicletaDAO {
                 throw new IllegalArgumentException("Tipo de bicicleta no reconocido.");
             }
 
-            sentencia.executeUpdate();
+            int filasAfectadas = sentencia.executeUpdate();
+
+            if (filasAfectadas == 0) {
+                throw new PersistenciaException(
+                        "No se pudo guardar la bicicleta."
+                );
+            }
 
         } catch (SQLException e) {
             throw new PersistenciaException("Error al guardar la bicicleta.", e);
