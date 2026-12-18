@@ -1,3 +1,4 @@
+
 package cl.duoc.bicicletas.dao;
 
 import cl.duoc.bicicletas.model.Bicicleta;
@@ -10,6 +11,8 @@ public interface BicicletaDAO {
     List<Bicicleta> listar();
 
     Bicicleta buscarPorCodigo(String codigo);
+
+    Bicicleta buscarPorCodigo(String codigo, String tipo);
 
     void actualizar(Bicicleta bicicleta);
 

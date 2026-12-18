@@ -165,6 +165,24 @@ public class BicicletaDAOImpl implements BicicletaDAO {
     }
 
     @Override
+    public Bicicleta buscarPorCodigo(String codigo, String tipo) {
+
+        if (codigo == null || codigo.isBlank()
+                || tipo == null || tipo.isBlank()) {
+            return null;
+        }
+
+        Bicicleta bicicleta = buscarPorCodigo(codigo);
+
+        if (bicicleta != null
+                && bicicleta.getTipo().equalsIgnoreCase(tipo.trim())) {
+            return bicicleta;
+        }
+
+        return null;
+    }
+
+    @Override
     public void actualizar(Bicicleta bicicleta) {
 
         String sql = """
